@@ -11,7 +11,7 @@ agentic coding in 30 loc. a loop, two tools, and an llm.
 - recursive agents: `delegate` and `goal` tools spawn sub-agents natively; any tool can also call `mi` as a child process
 - self-extending: agent can write its own tools via the `self` skill
 - `skill` tool loads markdown playbooks from `skills/` and `~/.agents/skills/` (auto-advertised in system prompt)
-- bundled skills: `plan`, `tasks`, `delegate`, `explore`, `refactor`, `review`, `verify`, `debug`, `tdd`, `new-skill`, `self`
+- bundled skills: `plan`, `tasks`, `delegate`, `explore`, `refactor`, `review`, `verify`, `debug`, `tdd`, `new-skill`, `self`, `floo`
 - modular tools: add new tools by dropping `.mjs` files in `tools/`, or keep your own in `~/.mi/tools/` so they survive upgrades (hot-loaded before each model call; a user tool with a bundled tool's name replaces it)
 - `--sandbox` mode: run inside a Docker container with PWD mounted — safe for destructive experiments. the container runs the same mi version as your install and gets your settings (`OPENAI_*`, `MODEL`, `REASONING_EFFORT`, `SYSTEM_PROMPT`, `MI_*`) from the shell and `config.json`. image ships with node, python, uv, git, GNU coreutils/grep/sed/awk/find, curl, jq, ssh, rsync, vim, less, procps, util-linux, bind-tools (dig), iputils (ping), tree
 - automatic `AGENTS.md` ingestion from current directory for repo-specific context
